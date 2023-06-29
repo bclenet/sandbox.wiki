@@ -1,3 +1,3 @@
 Welcome to the sandbox wiki!
 
-[link](./pipeline_status.md)
+[link](./pipeline_status)
