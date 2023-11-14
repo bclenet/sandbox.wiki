@@ -28,8 +28,8 @@ The *status* column tells whether the work on the pipeline is :
 | C88N | :orange_circle: | SPM | Yes | [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [116](https://github.com/Inria-Empenn/narps_open_pipelines/pull/116),  | No | :star::star::star::black_small_square: |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  | No | :star::star::star::black_small_square: |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  | No | :star::star::star::black_small_square: |
-| U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  | No | :star::star::star::star: |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square: |
+| U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  | No | :star::star::star::star: |
 | 27SS | :red_circle: | AFNI | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  | No | :star::star::black_small_square::black_small_square: |
 | 80GC | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square: |
@@ -37,38 +37,38 @@ The *status* column tells whether the work on the pipeline is :
 | O03M | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square: |
 | UI76 | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square: |
 | E6R3 | :red_circle: | AFNI, other | Yes |  |  | No | :star::star::black_small_square::black_small_square: |
+| C22U | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
+| XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | 3PQ2 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | 9Q6R | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square: |
-| C22U | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | I52Y | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | L9G5 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | P5F3 | :red_circle: | FSL | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
 | Q58J | :red_circle: | FSL | No |  |  | Yes | :star::star::star::black_small_square: |
-| XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | 51PW | :red_circle: | FSL | Yas |  |  | No | :star::star::star::black_small_square: |
 | 50GV | :red_circle: | FSL | Yes |  |  | No | :star::star::star::black_small_square: |
 | O21U | :red_circle: | FSL | Yes |  |  | No | :star::star::star::black_small_square: |
 | B23O | :red_circle: | FSL | Yes  |  |  | No | :star::star::star::black_small_square: |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | Yes | :star::star::black_small_square::black_small_square: |
 | I07H | :red_circle: | FSL, AFNI | Yes |  |  | Yes | :star::star::black_small_square::black_small_square: |
-| R7D1 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::star::black_small_square: |
 | X1Y5 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square: |
+| R7D1 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::star::black_small_square: |
 | X1Z4 | :red_circle: | FSL, HCP Workbench | No |  |  | Yes | :star::black_small_square::black_small_square::black_small_square: |
 | R42Q | :red_circle: | FSL, SPM, AFNI, nistats | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | AO86 | :red_circle: | FSL, nistats | Yes |  |  | No | :star::star::black_small_square::black_small_square: |
 | 2T7P | :red_circle: | Other | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
+| 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | 0H5E | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
 | 1P0Y | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | 6FH5 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
-| 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | L1A8 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
 | L3V8 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square: |
 | R5K7 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square: |
 | 3TR7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square: |
 | 5G9K | :red_circle: | SPM | Yes |  |  | Yes | :star::star::star::black_small_square: |
 | DC61 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square: |
-| E3B6 | :red_circle: | SPM | Yes |  |  | Yes | :star::star::star::star: |
 | L7J7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square: |
+| E3B6 | :red_circle: | SPM | Yes |  |  | Yes | :star::star::star::star: |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square: |
 | 16IN | :red_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes |  |  | Yes | :star::star::black_small_square::black_small_square: |
