@@ -6,10 +6,10 @@ The *status* column tells whether the work on the pipeline is :
 <br><br>The *main software* column gives a simplified version of what can be found in the team descriptions under the `general.software` column.
 <br><br>The *reproducibility* column rates the pipeline as follows:
  * default score is :star::star::star::star:;
- * -1 if the team did not use fmriprep data;
- * -1 if the team used several pieces of software (e.g.: FSL and AFNI);
- * -1 if the team used custom or marginal software (i.e.: something else than SPM, FSL, AFNI or nistats);
- * -1 if the team did not provided his source code.
+ * -1:star: if the team did not use fmriprep data;
+ * -1:star: if the team used several pieces of software (e.g.: FSL and AFNI);
+ * -1:star: if the team used custom or marginal software (i.e.: something else than SPM, FSL, AFNI or nistats);
+ * -1:star: if the team did not provided his source code.
 
 | team_id | status | main software | fmriprep used ? | related issues | related pull requests | excluded from NARPS analysis | reproducibility |
 | --- |:---:| --- | --- | --- | --- | --- | --- |
