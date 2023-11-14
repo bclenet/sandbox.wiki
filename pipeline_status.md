@@ -10,7 +10,7 @@ The *status* column tells whether the work on the pipeline is :
  * -1 if the team used several pieces of software (e.g.: FSL and AFNI);
  * -1 if the team used custom or marginal software (i.e.: something else than SPM, FSL, AFNI or nistats);
  * -1 if the team did not provided his source code.
-| team_id | status | main software | fmriprep used ? | related issues | related pull requests | excluded from NARPS analysis | reproducibility |
+<br>| team_id | status | main software | fmriprep used ? | related issues | related pull requests | excluded from NARPS analysis | reproducibility |
 | --- |:---:| --- | --- | --- | --- | --- | --- |
 | Q6O0 | :green_circle: | SPM | Yes |  |  | No |  :star::star::star::black_small_square:<br /> |
 | 6VV2 | :orange_circle: | AFNI | No  | [126](https://github.com/Inria-Empenn/narps_open_pipelines/issues/126), [36](https://github.com/Inria-Empenn/narps_open_pipelines/issues/36),  | [37](https://github.com/Inria-Empenn/narps_open_pipelines/pull/37),  | No |  :star::star::black_small_square::black_small_square:<br /> |
