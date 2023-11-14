@@ -10,3 +10,8 @@ These values were calculated by GitHub Actions run [# 6390861703](https://github
 | 2T6S | 40000 subjects | success | [0.78, 0.75] |
 
 This is a [:star: :star:](## "your hover text") example.
+
+:star::black_small_square::black_small_square::black_small_square:
+:star::star::black_small_square::black_small_square:
+:star::star::star::black_small_square:
+:star::star::star::star:
